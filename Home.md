@@ -1,15 +1,31 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>应用名字</title>
-</head>
-<body>
-<h1 style="font-size:40pt">iOS应用OTA安装<h1/>
-<h1 style="font-size:40pt">
-<a title="iPhone" href="itms-services://?action=download-manifest&url=https://192.168.10.193/installIPA.plist">Iphone Download</a>
-<h1/>
-<a title="iPhone" href="http://192.168.10.193/ca.crt">ssl 证书安装</a>
-<h1/>
-</body>
-</html>
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>assets</key>
+            <array>
+                <dict>
+                    <key>kind</key>
+                    <string>software-package</string>
+                    <key>url</key>
+                    <string>http://192.168.10.193/test.ipa</string>
+                </dict>
+            </array>
+            <key>metadata</key>
+            <dict>
+                <key>bundle-identifier</key>
+                <string>必须和打包的bundleidentifier一样</string>
+                <key>bundle-version</key>
+                <string>版本号</string>
+                <key>kind</key>
+                <string>software</string>
+                <key>releaseNotes</key>
+                <string>v1(可以随意填)</string>
+                <key>title</key>
+                <string>App名称</string>
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>
